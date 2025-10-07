@@ -1,3 +1,7 @@
+* {
+    box-sizing: border-box;
+}
+
 body {
     background-color: #0D0D2F;
     color: white;
@@ -67,4 +71,43 @@ h2 {
 strong {
     font-weight: 600;
     color:#A5D0E5;
+}
+
+.portfolio-img {
+    width: 100%;
+    margin: 0;
+    border-radius: 10px;
+    transition: all .2s;
+}
+
+.portfolio-img:hover {
+    border-radius: 50%;
+    transition: all .2s;
+}
+
+a.linkedin-link {
+    text-decoration: none;
+    color: white;
+    display: block;
+    margin: auto;
+    margin-top: .025em;
+    width: fit-content;
+    padding: .5em;
+    font-size: 1rem;
+    font-style: italic;
+    letter-spacing: 1.5px;
+    text-transform: capitalize;
+    /* font-weight: bolder; */
+}
+
+#card-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: .5em;
+    margin-top: 3em;
+}
+
+.card {
+    margin: 0;
+
 }
